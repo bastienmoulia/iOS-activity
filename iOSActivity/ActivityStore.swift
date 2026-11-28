@@ -7,7 +7,7 @@ final class ActivityStore: ObservableObject {
 
     private let fileURL: URL
 
-    static var defaultFileURL: URL {
+    nonisolated static var defaultFileURL: URL {
         FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
             .appendingPathComponent("activities.json")
     }
