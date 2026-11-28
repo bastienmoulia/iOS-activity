@@ -29,8 +29,8 @@ final class ActivityTracker: ObservableObject {
         CMMotionActivityManager.isActivityAvailable()
     }
 
-    init(store: ActivityStore = ActivityStore()) {
-        self.store = store
+    init(store: ActivityStore? = nil) {
+        self.store = store ?? ActivityStore()
     }
 
     /// Called when the app becomes active: saves the activities recorded while
